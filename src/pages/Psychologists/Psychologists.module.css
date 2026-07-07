@@ -1,0 +1,114 @@
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding-top: 40px;
+    padding-bottom: 100px;
+}
+
+@media (min-width: 768px) {
+    .section {
+        padding-top: 48px;
+        padding-bottom: 100px;
+    }
+}
+
+.toolbar {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 8px;
+}
+
+.sortLabel {
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--color-text-muted);
+}
+
+.dropdown {
+    position: relative;
+}
+
+.chevron {
+    transition: transform 0.15s ease;
+    flex-shrink: 0;
+}
+
+.chevronOpen {
+    transform: rotate(180deg);
+}
+
+.sortSelect {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 18px;
+    border-radius: var(--radius-md);
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+    font-size: 16px;
+    min-width: 226px;
+    height: 48px;
+}
+
+.dropdownMenu {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    z-index: 20;
+    min-width: 226px;
+    background-color: var(--color-surface);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-modal);
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.dropdownOption {
+    width: 100%;
+    text-align: left;
+    padding: 10px 12px;
+    border-radius: var(--radius-sm);
+    font-size: 15px;
+    color: var(--color-text-muted);
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.dropdownOption:hover {
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+}
+
+.dropdownOptionActive {
+    color: var(--color-text);
+    font-weight: 600;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.loadMore {
+    align-self: center;
+    margin-top: 32px;
+}
+
+.error {
+    color: var(--color-accent-dark);
+    text-align: center;
+    padding: 40px 0;
+}
+
+.empty {
+    color: var(--color-text-muted);
+    text-align: center;
+    padding: 40px 0;
+}

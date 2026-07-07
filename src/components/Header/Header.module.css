@@ -1,0 +1,297 @@
+.header {
+    background-color: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding-top: 24px;
+    padding-bottom: 24px;
+
+}
+
+.inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    flex-shrink: 0;
+}
+
+.logoServ {
+    color: var(--color-primary-dark);
+}
+
+.nav {
+    display: none;
+    align-items: center;
+    gap: 40px;
+}
+
+.mobileAuth .loginButton,
+.mobileAuth .logoutButton,
+.mobileAuth .btn-primary,
+.mobileAuth button {
+    width: 100%;
+}
+
+@media (min-width: 1024px) {
+    .nav {
+        display: flex;
+    }
+}
+
+.link {
+    font-weight: 500;
+    font-size: 15px;
+    color: var(--color-text);
+    position: relative;
+    padding-bottom: 4px;
+    transition: color 0.15s ease;
+}
+
+.link:hover {
+    color: var(--color-primary-dark);
+}
+
+
+.active::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -6px;
+    width: 8px;
+    height: 8px;
+    background-color: var(--color-primary);
+    border-radius: 50%;
+    transform: translateX(-50%);
+}
+
+.authArea {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.userInfo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.loginButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(25, 26, 21, 0.2);
+    border-radius: var(--radius-lg);
+    padding: 14px 39px;
+    width: 124px;
+    height: 48px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 125%;
+    letter-spacing: -0.01em;
+    color: var(--color-text);
+    white-space: nowrap;
+}
+
+.loginButton:hover,
+.loginButton:focus {
+    background-color: var(--color-primary-light);
+}
+
+.userName {
+    display: none;
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--color-text);
+}
+
+.avatarBadge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: var(--color-primary);
+    flex-shrink: 0;
+}
+
+@media (min-width: 640px) {
+    .userName {
+        display: inline;
+    }
+}
+
+.logoutButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(25, 26, 21, 0.2);
+    border-radius: 30px;
+    padding: 14px 39px;
+
+    height: 48px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 125%;
+    letter-spacing: -0.01em;
+    color: #191a15;
+
+}
+
+.logoutButton:hover,
+.loginButton:focus {
+    background-color: var(--color-primary-light);
+}
+
+.burgerButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    color: var(--color-text);
+}
+
+@media (min-width: 1024px) {
+    .burgerButton {
+        display: none;
+    }
+}
+
+.menuBackdrop {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(25, 26, 21, 0.6);
+    z-index: 200;
+    animation: menuFadeIn 0.2s ease;
+}
+
+.menuPanel {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: min(320px, 85vw);
+    background-color: var(--color-bg);
+    box-shadow: var(--shadow-modal);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    animation: menuSlideIn 0.25s ease;
+    overflow-y: auto;
+}
+
+.menuHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.menuCloseButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    color: var(--color-text);
+    background-color: var(--color-bg-alt);
+}
+
+.menuCloseButton:hover {
+    color: var(--color-primary-dark);
+}
+
+.mobileNav {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.mobileLink {
+    padding: 14px 12px;
+    border-radius: var(--radius-sm);
+    font-weight: 500;
+    font-size: 16px;
+    color: var(--color-text);
+}
+
+.mobileLink:hover {
+    background-color: var(--color-bg-alt);
+}
+
+.mobileLinkActive {
+    color: var(--color-primary-dark);
+    background-color: var(--color-primary-light);
+    font-weight: 600;
+}
+
+@media (min-width: 1024px) {
+    .menuBackdrop {
+        display: none;
+    }
+}
+
+@keyframes menuFadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes menuSlideIn {
+    from {
+        transform: translateX(100%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+.authArea {
+    display: none;
+}
+
+@media (min-width: 1024px) {
+    .authArea {
+        display: flex;
+        align-items: center;
+        gap: 28px;
+    }
+}
+
+.mobileAuth {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 24px;
+    border-top: 1px solid var(--color-border);
+}
+
+.userNameMobile {
+    font-weight: 600;
+    font-size: 14px;
+}

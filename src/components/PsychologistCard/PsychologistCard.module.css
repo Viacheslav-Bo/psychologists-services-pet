@@ -1,0 +1,297 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background-color: var(--color-bg-alt);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-card);
+    padding: 16px;
+}
+
+
+
+.avatarFrame {
+    position: relative;
+    flex-shrink: 0;
+    width: 112px;
+    height: 112px;
+    padding: 12px;
+    border: 2px solid var(--color-primary-light);
+    border-radius: var(--radius-lg);
+    margin: 0 auto;
+}
+
+.avatar {
+    width: 100%;
+    height: 100%;
+    border-radius: var(--radius-md);
+    object-fit: cover;
+}
+
+.statusDot {
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: var(--color-surface);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.statusDot::after {
+    content: '';
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #2ECC71;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.topRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+
+
+}
+
+.mainInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.rightSide {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.eyebrow {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--color-text-muted);
+    line-height: 1.5;
+    margin-bottom: 8px;
+
+
+}
+
+.priceValue {
+    color: var(--color-primary);
+}
+
+.heartButton {
+    color: var(--color-text);
+    transition: color 0.15s ease, transform 0.15s ease;
+    flex-shrink: 0;
+}
+
+.heartButton:hover {
+    transform: scale(1.08);
+}
+
+.heartActive {
+    color: var(--color-primary);
+}
+
+.name {
+    font-size: 24px;
+    line-height: 1.2;
+    font-weight: 500;
+}
+
+.stats {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--color-text-muted);
+}
+
+.statsList {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 8px;
+    column-gap: 4px;
+}
+
+.statItem {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    min-height: 40px;
+    height: auto;
+    border-radius: 24px;
+    padding: 8px 16px;
+    background: #f3f3f3;
+    width: fit-content;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+
+
+.label {
+    color: var(--color-text-muted);
+}
+
+.value {
+    color: var(--color-text);
+}
+
+.divider {
+    width: 1px;
+    height: 14px;
+    background-color: var(--color-border);
+}
+
+.metaRow {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.rating {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.about {
+    color: var(--color-text-muted);
+    font-size: 13px;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+.readMore {
+    align-self: flex-start;
+    font-weight: 600;
+    font-size: 16px;
+    color: var(--color-text);
+    text-decoration: underline;
+    margin-top: 14px;
+}
+
+.readMore:hover,
+.readMore:focus-visible {
+    color: var(--color-primary);
+}
+
+.reviews {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+}
+
+.review {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.reviewHeader {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.reviewAvatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+.reviewAuthor {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.25;
+}
+
+.reviewRating {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    color: var(--color-text-muted);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.25;
+}
+
+.reviewComment {
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--color-text-muted);
+    line-height: 1.25;
+}
+
+.btnOrder {
+    width: 100%;
+    max-width: 227px;
+    margin-top: 40px;
+
+
+}
+
+
+
+@media (min-width: 768px) {
+    .statItem {
+        font-size: 16px;
+        font-weight: 500;
+    }
+
+    .about {
+        font-size: 16px;
+    }
+
+
+    .card {
+        flex-direction: row;
+        padding: 24px;
+    }
+
+    .metaRow {
+        flex-direction: row;
+    }
+
+    .info {
+        flex-direction: row;
+    }
+
+    .rightSide {
+        flex-direction: row;
+    }
+
+
+}

@@ -1,0 +1,102 @@
+<svg style="position: absolute; width: 0; height: 0; overflow: hidden;" aria-hidden="true" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <style>
+        .default-palette, .palette0 {color: currentColor;
+            --color0: #fbfbfb;
+            --color1: #ffc531;
+        }
+    </style>
+    <defs>
+        <symbol id="clock" viewBox="0 0 20 20" fill="none">
+            <g stroke-width="1.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#a)">
+                <path d="M10 18.333a8.333 8.333 0 1 0 0-16.666 8.333 8.333 0 0 0 0 16.666" />
+                <path d="M10 5v5l3.333 1.667" />
+            </g>
+            <defs>
+                <clipPath id="a">
+                    <path fill="#fff" d="M0 0h20v20H0z" />
+                </clipPath>
+            </defs>
+        </symbol>
+        <symbol id="avtr" viewBox="0 0 16 16" fill="none">
+            <path fill="var(--color0, #fbfbfb)" d="M8 0a4 4 0 1 1 0 8 4 4 0 0 1 0-8M8 10c4.42 0 8 1.79 8 4v2H0v-2c0-2.21 3.58-4 8-4" />
+        </symbol>
+        <symbol id="like" viewBox="0 0 26 26" fill="none">
+            <path stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M22.577 4.994a5.96 5.96 0 0 0-8.429 0L13 6.142 11.852 4.994a5.96 5.96 0 1 0-8.429 8.429l1.149 1.148L13 22.999l8.428-8.428 1.149-1.149a5.96 5.96 0 0 0 0-8.428" />
+        </symbol>
+        <symbol id="like-filled" viewBox="0 0 26 26" fill="none">
+    <path
+        d="M22.5766 4.99417C22.0233 4.44059 21.3663 4.00145 20.6433 3.70184C19.9202 3.40223 19.1452 3.24802 18.3625 3.24802C17.5798 3.24802 16.8047 3.40223 16.0817 3.70184C15.3586 4.00145 14.7016 4.44059 14.1483 4.99417L13 6.1425L11.8516 4.99417C10.734 3.8765 9.21809 3.2486 7.63747 3.2486C6.05685 3.2486 4.54097 3.8765 3.4233 4.99417C2.30563 6.11183 1.67773 7.62772 1.67773 9.20833C1.67773 10.789 2.30563 12.3048 3.4233 13.4225L4.57163 14.5708L13 22.9992L21.4283 14.5708L22.5766 13.4225C23.1302 12.8692 23.5693 12.2122 23.869 11.4891C24.1686 10.7661 24.3228 9.99103 24.3228 9.20833C24.3228 8.42564 24.1686 7.65061 23.869 6.92753C23.5693 6.20445 23.1302 5.54749 22.5766 4.99417Z"
+        fill="currentColor"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+    />
+</symbol>
+        <symbol id="star" viewBox="0 0 16 16" fill="none">
+            <path stroke-width="1.2" stroke="var(--color1, #ffc531)" fill="var(--color1, #ffc531)" d="M9.8 4.697c0.159 0.302 0.449 0.512 0.785 0.57l3.8 0.657-2.688 2.767a1.1 1.1 0 0 0-0.3 0.923l0.55 3.818-3.462-1.702-0.117-0.05a1.1 1.1 0 0 0-0.736 0l-0.117 0.05-3.462 1.702 0.55-3.818a1.1 1.1 0 0 0-0.3-0.923L1.614 5.924 5.415 5.268A1.1 1.1 0 0 0 6.2 4.698L8 1.285z" />
+            <defs>
+                <clipPath id="a1">
+                    <path fill="#fff" d="M0 0h16v16H0z" />
+                </clipPath>
+            </defs>
+        </symbol>
+    </defs>
+
+<symbol id="eye" viewBox="0 0 20 20" fill="none">
+    <path
+        d="M0.833374 10C0.833374 10 4.16671 3.33334 10 3.33334C15.8334 3.33334 19.1667 10 19.1667 10C19.1667 10 15.8334 16.6667 10 16.6667C4.16671 16.6667 0.833374 10 0.833374 10Z"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+    />
+    <path
+        d="M10 12.5C11.3807 12.5 12.5 11.3807 12.5 10C12.5 8.61929 11.3807 7.5 10 7.5C8.61929 7.5 7.5 8.61929 7.5 10C7.5 11.3807 8.61929 12.5 10 12.5Z"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+    />
+</symbol>
+
+<symbol id="eye-off" viewBox="0 0 20 20" fill="none">
+    <path
+        d="M14.95 14.95C13.5255 16.0358 11.791 16.6374 10 16.6667C4.16671 16.6667 0.833374 10 0.833374 10C1.86995 8.06825 3.30765 6.38051 5.05004 5.05M8.25004 3.53333C8.82365 3.39907 9.41093 3.33195 10 3.33333C15.8334 3.33333 19.1667 10 19.1667 10C18.6609 10.9463 18.0576 11.8373 17.3667 12.6583M11.7667 11.7667C11.5378 12.0123 11.2618 12.2093 10.9552 12.3459C10.6485 12.4826 10.3175 12.556 9.98178 12.562C9.64611 12.5679 9.31268 12.5061 9.00138 12.3804C8.69009 12.2547 8.40731 12.0675 8.16991 11.8301C7.93252 11.5927 7.74537 11.31 7.61963 10.9987C7.4939 10.6874 7.43215 10.3539 7.43807 10.0183C7.44399 9.68258 7.51747 9.35154 7.65411 9.04487C7.79075 8.73821 7.98775 8.46221 8.23338 8.23333"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+    />
+    <path
+        d="M0.833374 0.833336L19.1667 19.1667"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+    />
+</symbol>
+
+<symbol id="close" viewBox="0 0 19 19" fill="none">
+    <path
+        d="M17.25 1.25L1.25 17.25"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+    />
+    <path
+        d="M1.25 1.25L17.25 17.25"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+    />
+</symbol>
+
+<symbol id="arrow-up-right" viewBox="0 0 14 16" fill="none">
+    <path
+        d="M12.6215 0.860952C12.5447 0.314042 12.039 -0.067006 11.4921 0.00985689L2.57967 1.26242C2.03276 1.33928 1.65171 1.84495 1.72857 2.39186C1.80544 2.93877 2.31111 3.31981 2.85802 3.24295L10.7802 2.12957L11.8935 10.0517C11.9704 10.5986 12.4761 10.9797 13.023 10.9028C13.5699 10.8259 13.9509 10.3203 13.8741 9.77336L12.6215 0.860952ZM1.59722 15.9774L12.4299 1.60194L10.8326 0.398311L-5.14388e-05 14.7737L1.59722 15.9774Z"
+        fill="currentColor"
+    />
+</symbol>
+
+</svg>
